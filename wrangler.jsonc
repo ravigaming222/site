@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Static site: Cloudflare serves the files as they are. What gets published is listed in .assetsignore.
+  "name": "site",
+  "compatibility_date": "2026-11-10",
+  "observability": { "enabled": true },
+  "assets": { "directory": "." }
+}
